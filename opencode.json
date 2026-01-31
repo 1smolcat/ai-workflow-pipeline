@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "anthropic": {
+      "disabled": false
+    }
+  },
+  "model": {
+    "build": "anthropic/claude-opus-4-5-20251101",
+    "plan": "anthropic/claude-opus-4-5-20251101"
+  },
+  "mcpServers": {},
+  "instructions": "You are working on a full-stack web application. Follow the task description precisely. Write clean, production-quality code. Run tests after making changes. Do not over-engineer or add features beyond what the task specifies."
+}
